@@ -46,6 +46,7 @@ b.	Configuration:
 c.	Multi-container pod: 
 
 •	https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-initialization/ 
+
 •	https://kubernetes.io/docs/concepts/cluster-administration/logging/ 
 
 •	https://kubernetes.io/blog/2015/06/the-distributed-system-toolkit-patterns/
