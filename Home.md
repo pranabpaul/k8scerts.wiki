@@ -4,5 +4,5 @@ Certified Kubernetes Administrator (CKA) and Certified Kubernetes Application De
 
 Saying this, both the certification focus on proficiency in certian areas and has a specific pattern. As I recently passed both these tests - I thought of sharing a guide how to train for these exams. 
 
-[Certified Kubernetes Application Developer](https://github.com/pranabpaul/k8scerts/wiki/CKAD)
+[Certified Kubernetes Application Developer (CKAD)](https://github.com/pranabpaul/k8scerts/wiki/CKAD)
  
