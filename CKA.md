@@ -1,7 +1,7 @@
 # Prepare for CKA – Step by Step
 
 
-Today I passed CKA certification test in it's new format started from Sept 2020. It's no longer a 3 hours exam - it's 2 hours in length and consists of 17 questions of various length and weightage. I recommend following steps to prepare for the exam:
+Recently I passed CKA certification test in it's new format started from Sept 2020. It's no longer a 3 hours exam - it's 2 hours in length and consists of 17 questions of various length and weightage. I recommend following steps to prepare for the exam:
 
 **Curriculum:** Go through the latest CKA curriculum or contents/sections of the test. You will find the latest here: https://github.com/cncf/curriculum. It’s important to know it beforehand. Because Kubernetes is a vast subject and not everything is part of the test.
 
