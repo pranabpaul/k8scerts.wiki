@@ -8,7 +8,7 @@ Kubernetes the hard way: https://github.com/ivanfioravanti/kubernetes-the-hard-w
 
 Here is a step by step process to implement a multi-node Kubernetes cluster on Azure using Kubeadm and upgrade:
 
-Set up Azure Resources: https://gist.github.com/pranabpaul/5cee4fe354079dba9e2bb52430c4b91d
+Set up Azure Resources: https://github.com/pranabpaul/k8scerts/blob/main/azure-resources
 
 Install Docker and Kubernetes to all nodes: https://gist.github.com/pranabpaul/2ba3c611d1a39e62ba8d321705f0cf8a
 
