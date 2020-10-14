@@ -10,7 +10,7 @@ Here is a step by step process to implement a multi-node Kubernetes cluster on A
 
 Set up Azure Resources: https://github.com/pranabpaul/k8scerts/blob/main/azure-resources
 
-Install Docker and Kubernetes to all nodes: https://gist.github.com/pranabpaul/2ba3c611d1a39e62ba8d321705f0cf8a
+Install Docker and Kubernetes to all nodes: https://github.com/pranabpaul/k8scerts/blob/main/install
 
 Start deploying the master and worker nodes: https://gist.github.com/pranabpaul/4c12db88001c22ae6e8ab8e6e691e39c
 
