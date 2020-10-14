@@ -17,7 +17,7 @@ Or, from Linux Foundation: https://training.linuxfoundation.org/certification/ce
 
 **Check your skill:** Here I recommend to take the tests/hands-on-labs in case you have joined one the above mentioned courses. Also prepare your own Kubernetes cluster using Kubeadm and work on it. I preparaed a step by tutorial to build a Kubernetes cluster on Azure using Kubeadm: 
 
-[https://github.com/praProvisioning a Multi Node Kubernetes Cluster on Azure Using kubeadm](https://github.com/pranabpaul/k8scerts/wiki/Provisioning-a-Multi-Node-Kubernetes-Cluster-on-Azure-Using-kubeadm).
+[Provisioning a Multi Node Kubernetes Cluster on Azure Using kubeadm](https://github.com/pranabpaul/k8scerts/wiki/Provisioning-a-Multi-Node-Kubernetes-Cluster-on-Azure-Using-kubeadm).
 
 **Practice:** This is the most crucial part of your preparation. Prepare your own question banks with some questions on cluster upgrade, cluster level, service and pod level troubleshooting and by combining following 2 sources (although those are targeted for CKAD but you will find some stuffs common) and practice hard so that you can complete 17 questions within 2 hours:
 
