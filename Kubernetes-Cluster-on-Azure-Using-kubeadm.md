@@ -12,7 +12,7 @@ Set up Azure Resources: https://github.com/pranabpaul/k8scerts/blob/main/azure-r
 
 Install Docker and Kubernetes to all nodes: https://github.com/pranabpaul/k8scerts/blob/main/install
 
-Start deploying the master and worker nodes: https://gist.github.com/pranabpaul/4c12db88001c22ae6e8ab8e6e691e39c
+Start deploying the master and worker nodes: https://github.com/pranabpaul/k8scerts/blob/main/configure
 
 Perform tests: https://gist.github.com/pranabpaul/058964b121cea2ae333777d4375cf291
 
