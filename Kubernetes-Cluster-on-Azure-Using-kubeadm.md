@@ -14,6 +14,6 @@ Install Docker and Kubernetes to all nodes: https://github.com/pranabpaul/k8scer
 
 Start deploying the master and worker nodes: https://github.com/pranabpaul/k8scerts/blob/main/configure
 
-Perform tests: https://gist.github.com/pranabpaul/058964b121cea2ae333777d4375cf291
+Perform tests: https://github.com/pranabpaul/k8scerts/blob/main/test
 
-Upgrade the cluster: https://gist.github.com/pranabpaul/5884e48221d2d659a6c0b39ad451e1ac
+Upgrade the cluster: https://github.com/pranabpaul/k8scerts/blob/main/upgrade
